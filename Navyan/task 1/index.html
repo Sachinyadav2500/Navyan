@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sachin Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <h2>Sachin</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button onclick="toggleMode()">🌙</button>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Hi, I'm Sachin 👋</h1>
+  <p>Frontend Developer | JavaScript Enthusiast</p>
+  <div class="hero-btns">
+    <button onclick="scrollToSection('projects')">View Work</button>
+    <a href="resume.pdf" download><button>Download Resume</button></a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="glass reveal">
+  <h2>About Me</h2>
+  <p>I build responsive and modern websites using HTML, CSS, and JavaScript.</p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="glass reveal">
+  <h2>Skills</h2>
+
+  <div class="skill-bar">
+    <p>HTML</p>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill-bar">
+    <p>CSS</p>
+    <div class="bar"><div style="width:80%"></div></div>
+  </div>
+
+  <div class="skill-bar">
+    <p>JavaScript</p>
+    <div class="bar"><div style="width:75%"></div></div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>To-Do App</h3>
+      <p>Task manager with local storage</p>
+    </div>
+
+    <div class="card">
+      <h3>Landing Page</h3>
+      <p>Startup landing page UI</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="glass reveal">
+  <h2>Contact</h2>
+  <p>Email: sachinyadav630745@email.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Sachin Yadav</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
